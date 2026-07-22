@@ -1,0 +1,14 @@
+name: Telegram Digital Shop — Codebase Guide
+id: d4f29b4e-d8db-473b-b8d3-01a1fcd1fc06
+branches:
+  - id: 6694f516-29f9-436f-adc6-f9b1797a5343
+    name: main
+    cells:
+      - id: 4d9955aa-ac77-4d4a-bf2b-28386a5b0e4a
+        type: markdown
+        position: 0
+        parent: null
+      - id: 9a24ca06-ce07-445d-ac99-00710e73fa22
+        type: code
+        position: 1
+        parent: 4d9955aa-ac77-4d4a-bf2b-28386a5b0e4a
